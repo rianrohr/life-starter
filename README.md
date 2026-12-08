@@ -1,1 +1,1 @@
-# job-generator
+# life-starter
